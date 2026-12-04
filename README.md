@@ -1,4 +1,5 @@
 Caio Morais - Kayke Molinari
+
 Testador de Memoria ram feito em duas versoes, Python e C botavel 
 
 Voce tem tres Opções para usar o Testador.
